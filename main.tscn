@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://bv6exkb6v5hjn"]
+
+[ext_resource type="Script" uid="uid://bg7von6hpdos1" path="res://polygon_edit.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://brq4mktu0c67m" path="res://player/player.tscn" id="1_ig7tw"]
+[ext_resource type="Material" uid="uid://sdre3avqwhey" path="res://border/border_material.tres" id="3_h2yge"]
+[ext_resource type="Script" uid="uid://sbkq4wb1a51e" path="res://enemy/enemy.gd" id="4_1bvp3"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ig7tw"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_0xm2m"]
+sky_material = SubResource("ProceduralSkyMaterial_ig7tw")
+
+[sub_resource type="Environment" id="Environment_h2yge"]
+background_mode = 2
+sky = SubResource("Sky_0xm2m")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0xm2m"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1bvp3"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lquwl"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_1bvp3"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_lquwl"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_7mycd"]
+data = PackedVector3Array(-5, -0.50000024, -5, -4, -0.49999982, 4, -4, -0.5000002, -4, -5, -0.50000024, -5, -4, -0.5000002, -4, 0, -0.50000024, -5, -5, -0.50000024, -5, 0, -0.50000024, -5, -5, 0.4999998, -5, 0, -0.50000024, -5, -4, -0.5000002, -4, 1, -0.5000002, -4, -5, -0.50000024, -5, -5, -0.49999976, 5, -4, -0.49999982, 4, -5, -0.50000024, -5, -5, 0.50000024, 5, -5, -0.49999976, 5, -5, -0.49999976, 5, 5, -0.49999976, 5, -4, -0.49999982, 4, -5, -0.50000024, -5, -5, 0.4999998, -5, -5, 0.50000024, 5, -5, 0.4999998, -5, 0, 0.4999998, -5, -4, 0.49999982, -4, -5, 0.4999998, -5, 0, -0.50000024, -5, 0, 0.4999998, -5, 0, 0.4999998, -5, 1, 0.49999982, -4, -4, 0.49999982, -4, -5, 0.4999998, -5, -4, 0.49999982, -4, -5, 0.50000024, 5, -5, 0.50000024, 5, -4, 0.49999982, -4, -4, 0.5000002, 4, -5, -0.49999976, 5, -5, 0.50000024, 5, 5, 0.50000024, 5, -5, 0.50000024, 5, -4, 0.5000002, 4, 5, 0.50000024, 5, 0, -0.50000036, -8, 0, -0.50000024, -5, 1, -0.5000002, -4, 0, -0.50000036, -8, 1, -0.5000002, -4, 1, -0.5000003, -7, 0, -0.50000036, -8, 1, -0.5000003, -7, 5, -0.50000036, -8, 0, -0.50000036, -8, 0, 0.4999998, -5, 0, -0.50000024, -5, 0, -0.50000036, -8, 5, -0.50000036, -8, 0, 0.49999964, -8, 5, -0.50000036, -8, 1, -0.5000003, -7, 4, -0.5000003, -7, 5, -0.50000036, -8, 4, -0.5000003, -7, 5, -0.49999976, 5, 5, -0.50000036, -8, 5, -0.49999976, 5, 5, 0.49999964, -8, 5, -0.49999976, 5, 4, -0.49999982, 4, -4, -0.49999982, 4, -5, -0.49999976, 5, 5, 0.50000024, 5, 5, -0.49999976, 5, 5, -0.49999976, 5, 4, -0.5000003, -7, 4, -0.49999982, 4, 0, -0.50000036, -8, 0, 0.49999964, -8, 0, 0.4999998, -5, 0, 0.49999964, -8, 1, 0.4999997, -7, 0, 0.4999998, -5, 0, 0.4999998, -5, 1, 0.4999997, -7, 1, 0.49999982, -4, 0, 0.49999964, -8, 4, 0.4999997, -7, 1, 0.4999997, -7, 5, -0.50000036, -8, 5, 0.49999964, -8, 0, 0.49999964, -8, 0, 0.49999964, -8, 5, 0.49999964, -8, 4, 0.4999997, -7, 5, 0.49999964, -8, 4, 0.5000002, 4, 4, 0.4999997, -7, 5, 0.50000024, 5, -4, 0.5000002, 4, 4, 0.5000002, 4, 5, -0.49999976, 5, 5, 0.50000024, 5, 5, 0.49999964, -8, 5, 0.49999964, -8, 5, 0.50000024, 5, 4, 0.5000002, 4, -4, -0.5000002, -4, 1, 0.49999982, -4, 1, -0.5000002, -4, -4, -0.5000002, -4, -4, -0.49999982, 4, -4, 0.49999982, -4, -4, -0.49999982, 4, 4, -0.49999982, 4, -4, 0.5000002, 4, 1, 0.49999982, -4, -4, -0.5000002, -4, -4, 0.49999982, -4, -4, 0.49999982, -4, -4, -0.49999982, 4, -4, 0.5000002, 4, 1, -0.5000003, -7, 1, -0.5000002, -4, 1, 0.4999997, -7, 4, -0.5000003, -7, 1, -0.5000003, -7, 4, 0.4999997, -7, 4, -0.49999982, 4, 4, -0.5000003, -7, 4, 0.5000002, 4, 1, -0.5000002, -4, 1, 0.49999982, -4, 1, 0.4999997, -7, 1, -0.5000003, -7, 1, 0.4999997, -7, 4, 0.4999997, -7, 4, -0.5000003, -7, 4, 0.4999997, -7, 4, 0.5000002, 4, -4, 0.5000002, 4, 4, -0.49999982, 4, 4, 0.5000002, 4)
+
+[node name="Node3D" type="Node3D" unique_id=582205543]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2009182738]
+environment = SubResource("Environment_h2yge")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=1506254185]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGPolygonEdit" type="CSGPolygon3D" parent="." unique_id=398301795]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.5, 0)
+visible = false
+polygon = PackedVector2Array(-4, -4, -4, 4, 1, 4, 1, 7, 4, 7, 4, 4, 4, -4, -4, -4)
+script = ExtResource("1_0xm2m")
+
+[node name="Player" parent="." unique_id=668156014 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 4.5)
+collision_layer = 4
+
+[node name="Floor" type="CSGCombiner3D" parent="." unique_id=689722368]
+unique_name_in_owner = true
+material_override = SubResource("StandardMaterial3D_0xm2m")
+
+[node name="CSGFloor" type="CSGPolygon3D" parent="Floor" unique_id=1615355045]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+polygon = PackedVector2Array(-4, -4, -4, 4, 1, 4, 1, 7, 4, 7, 4, 4, 4, -4, -4, -4)
+depth = 0.5
+
+[node name="Border" type="CSGCombiner3D" parent="." unique_id=1729975183]
+material_override = ExtResource("3_h2yge")
+use_collision = true
+collision_layer = 2
+collision_mask = 0
+
+[node name="BorderUnion" type="CSGCombiner3D" parent="Border" unique_id=373597770]
+unique_name_in_owner = true
+
+[node name="BorderOuter" type="CSGPolygon3D" parent="Border/BorderUnion" unique_id=1591205612]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.5, 0)
+polygon = PackedVector2Array(-5, -5, -5, 5, 0, 5, 0, 8, 5, 8, 5, -5)
+
+[node name="BorderSubtraction" type="CSGCombiner3D" parent="Border" unique_id=147342247]
+unique_name_in_owner = true
+operation = 2
+
+[node name="BorderInner" type="CSGPolygon3D" parent="Border/BorderSubtraction" unique_id=1985347912]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.6, 0)
+polygon = PackedVector2Array(-4, -4, -4, 4, 1, 4, 1, 7, 4, 7, 4, 4, 4, -4, -4, -4)
+depth = 1.2
+
+[node name="BorderCollision" type="CSGCombiner3D" parent="." unique_id=1498476894]
+transparency = 1.0
+cast_shadow = 0
+collision_mask = 0
+
+[node name="BorderCollisionUnion" type="CSGCombiner3D" parent="BorderCollision" unique_id=1543504877]
+unique_name_in_owner = true
+cast_shadow = 0
+use_collision = true
+collision_mask = 0
+
+[node name="CSGBorderCollisionOuter2" type="CSGPolygon3D" parent="BorderCollision/BorderCollisionUnion" unique_id=1733888386]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 1.5, 0)
+polygon = PackedVector2Array(-5.1, -5.1, -5.1, 5.1, -0.1, 5.1, -0.1, 8.1, 5.1, 8.1, 5.1, -5.1)
+depth = 2.0
+
+[node name="BorderCollisionSubtraction" type="CSGCombiner3D" parent="BorderCollision" unique_id=1512240131]
+unique_name_in_owner = true
+operation = 2
+
+[node name="CSGBorderCollisionInner2" type="CSGPolygon3D" parent="BorderCollision/BorderCollisionSubtraction" unique_id=1731208995]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 1.6, 0)
+polygon = PackedVector2Array(-5, -5, -5, 5, 0, 5, 0, 8, 5, 8, 5, -5)
+depth = 2.2
+
+[node name="Enemy" type="RigidBody3D" parent="." unique_id=1130252762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+collision_layer = 8
+collision_mask = 2
+physics_material_override = SubResource("PhysicsMaterial_1bvp3")
+max_contacts_reported = 3
+script = ExtResource("4_1bvp3")
+metadata/_custom_type_script = "uid://sbkq4wb1a51e"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Enemy" unique_id=817214780]
+shape = SubResource("SphereShape3D_lquwl")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Enemy" unique_id=480709082]
+mesh = SubResource("SphereMesh_1bvp3")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1543157916]
+collision_layer = 2
+collision_mask = 0
+physics_material_override = SubResource("PhysicsMaterial_lquwl")
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=549236225]
+shape = SubResource("ConcavePolygonShape3D_7mycd")

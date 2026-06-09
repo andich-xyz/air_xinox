@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://sdre3avqwhey"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5nxuo"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_r2264"]
+noise = SubResource("FastNoiseLite_5nxuo")
+seamless = true
+as_normal_map = true
+
+[resource]
+albedo_color = Color(0.73, 0.38471007, 0.102199994, 1)
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_r2264")
+uv1_triplanar = true
