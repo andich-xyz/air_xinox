@@ -35,6 +35,14 @@ bounce = 1.0
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_7mycd"]
 data = PackedVector3Array(-5, -0.50000024, -5, -4, -0.49999982, 4, -4, -0.5000002, -4, -5, -0.50000024, -5, -4, -0.5000002, -4, 0, -0.50000024, -5, -5, -0.50000024, -5, 0, -0.50000024, -5, -5, 0.4999998, -5, 0, -0.50000024, -5, -4, -0.5000002, -4, 1, -0.5000002, -4, -5, -0.50000024, -5, -5, -0.49999976, 5, -4, -0.49999982, 4, -5, -0.50000024, -5, -5, 0.50000024, 5, -5, -0.49999976, 5, -5, -0.49999976, 5, 5, -0.49999976, 5, -4, -0.49999982, 4, -5, -0.50000024, -5, -5, 0.4999998, -5, -5, 0.50000024, 5, -5, 0.4999998, -5, 0, 0.4999998, -5, -4, 0.49999982, -4, -5, 0.4999998, -5, 0, -0.50000024, -5, 0, 0.4999998, -5, 0, 0.4999998, -5, 1, 0.49999982, -4, -4, 0.49999982, -4, -5, 0.4999998, -5, -4, 0.49999982, -4, -5, 0.50000024, 5, -5, 0.50000024, 5, -4, 0.49999982, -4, -4, 0.5000002, 4, -5, -0.49999976, 5, -5, 0.50000024, 5, 5, 0.50000024, 5, -5, 0.50000024, 5, -4, 0.5000002, 4, 5, 0.50000024, 5, 0, -0.50000036, -8, 0, -0.50000024, -5, 1, -0.5000002, -4, 0, -0.50000036, -8, 1, -0.5000002, -4, 1, -0.5000003, -7, 0, -0.50000036, -8, 1, -0.5000003, -7, 5, -0.50000036, -8, 0, -0.50000036, -8, 0, 0.4999998, -5, 0, -0.50000024, -5, 0, -0.50000036, -8, 5, -0.50000036, -8, 0, 0.49999964, -8, 5, -0.50000036, -8, 1, -0.5000003, -7, 4, -0.5000003, -7, 5, -0.50000036, -8, 4, -0.5000003, -7, 5, -0.49999976, 5, 5, -0.50000036, -8, 5, -0.49999976, 5, 5, 0.49999964, -8, 5, -0.49999976, 5, 4, -0.49999982, 4, -4, -0.49999982, 4, -5, -0.49999976, 5, 5, 0.50000024, 5, 5, -0.49999976, 5, 5, -0.49999976, 5, 4, -0.5000003, -7, 4, -0.49999982, 4, 0, -0.50000036, -8, 0, 0.49999964, -8, 0, 0.4999998, -5, 0, 0.49999964, -8, 1, 0.4999997, -7, 0, 0.4999998, -5, 0, 0.4999998, -5, 1, 0.4999997, -7, 1, 0.49999982, -4, 0, 0.49999964, -8, 4, 0.4999997, -7, 1, 0.4999997, -7, 5, -0.50000036, -8, 5, 0.49999964, -8, 0, 0.49999964, -8, 0, 0.49999964, -8, 5, 0.49999964, -8, 4, 0.4999997, -7, 5, 0.49999964, -8, 4, 0.5000002, 4, 4, 0.4999997, -7, 5, 0.50000024, 5, -4, 0.5000002, 4, 4, 0.5000002, 4, 5, -0.49999976, 5, 5, 0.50000024, 5, 5, 0.49999964, -8, 5, 0.49999964, -8, 5, 0.50000024, 5, 4, 0.5000002, 4, -4, -0.5000002, -4, 1, 0.49999982, -4, 1, -0.5000002, -4, -4, -0.5000002, -4, -4, -0.49999982, 4, -4, 0.49999982, -4, -4, -0.49999982, 4, 4, -0.49999982, 4, -4, 0.5000002, 4, 1, 0.49999982, -4, -4, -0.5000002, -4, -4, 0.49999982, -4, -4, 0.49999982, -4, -4, -0.49999982, 4, -4, 0.5000002, 4, 1, -0.5000003, -7, 1, -0.5000002, -4, 1, 0.4999997, -7, 4, -0.5000003, -7, 1, -0.5000003, -7, 4, 0.4999997, -7, 4, -0.49999982, 4, 4, -0.5000003, -7, 4, 0.5000002, 4, 1, -0.5000002, -4, 1, 0.49999982, -4, 1, 0.4999997, -7, 1, -0.5000003, -7, 1, 0.4999997, -7, 4, 0.4999997, -7, 4, -0.5000003, -7, 4, 0.4999997, -7, 4, 0.5000002, 4, -4, 0.5000002, 4, 4, -0.49999982, 4, 4, 0.5000002, 4)
 
+[sub_resource type="Gradient" id="Gradient_1bvp3"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(1, 1, 1, 0.26666668)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_lquwl"]
+gradient = SubResource("Gradient_1bvp3")
+fill_from = Vector2(0.5, 0.5)
+
 [node name="Node3D" type="Node3D" unique_id=582205543]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2009182738]
@@ -132,3 +140,59 @@ physics_material_override = SubResource("PhysicsMaterial_lquwl")
 
 [node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=549236225]
 shape = SubResource("ConcavePolygonShape3D_7mycd")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=604937787]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer" unique_id=2094194228]
+self_modulate = Color(1, 1, 1, 0)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 73.0
+offset_top = -331.0
+offset_right = 273.0
+offset_bottom = -199.0
+grow_vertical = 0
+scale = Vector2(2, 2)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PanelContainer" unique_id=268435212]
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="Control2" type="Control" parent="CanvasLayer/PanelContainer/VBoxContainer" unique_id=930645285]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="CanvasLayer/PanelContainer/VBoxContainer/Control2" unique_id=772366944]
+texture_normal = SubResource("GradientTexture2D_lquwl")
+action = "move_forward"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/PanelContainer/VBoxContainer" unique_id=1121681661]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="CanvasLayer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=105386587]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="CanvasLayer/PanelContainer/VBoxContainer/HBoxContainer/Control" unique_id=1344691214]
+texture_normal = SubResource("GradientTexture2D_lquwl")
+action = "move_left"
+
+[node name="Control2" type="Control" parent="CanvasLayer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=834115217]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="CanvasLayer/PanelContainer/VBoxContainer/HBoxContainer/Control2" unique_id=994297546]
+texture_normal = SubResource("GradientTexture2D_lquwl")
+action = "move_backward"
+
+[node name="Control3" type="Control" parent="CanvasLayer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1681730293]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="CanvasLayer/PanelContainer/VBoxContainer/HBoxContainer/Control3" unique_id=2129521510]
+texture_normal = SubResource("GradientTexture2D_lquwl")
+action = "move_right"
