@@ -2,7 +2,7 @@ class_name Enemy
 extends RigidBody3D
 
 
-var speed: float = 5.0
+@export var speed: float = 5.0
 
 
 func _ready() -> void:
@@ -18,7 +18,8 @@ func _ready() -> void:
 	#linear_velocity = linear_velocity.bounce(Vector3.BACK)
 
 
-#func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
+func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
+	state.linear_velocity = state.linear_velocity.normalized() * speed * Vector3(1,0,1)
 	#if state.get_contact_count() == 0:
 		#return
 	#var contact_normal: Vector3 = state.get_contact_local_normal(0)

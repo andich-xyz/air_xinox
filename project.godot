@@ -13,7 +13,7 @@ config_version=5
 config/name="Air Xinox"
 config/tags=PackedStringArray("3d", "game", "top_down")
 run/main_scene="uid://bv6exkb6v5hjn"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
 [input]
@@ -49,6 +49,7 @@ move_backward={
 3d_physics/layer_2="Border"
 3d_physics/layer_3="Player"
 3d_physics/layer_4="Enemy"
+3d_physics/layer_5="Floor"
 
 [physics]
 
