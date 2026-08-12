@@ -3,7 +3,7 @@ extends CharacterBody3D
 
 
 signal trail_started
-signal trail_closed
+signal trail_closed(trail_curve: Curve)
 signal direction_changed
 var speed = 5.0
 var ray_cast_hit_floor: bool
@@ -65,14 +65,14 @@ func _process_raycast() -> void:
 		return
 	var collider: Object = ray_cast.get_collider()
 	var collider_layer: int = collider.get("collision_layer")
-	if collider_layer == 2: #Border
-		if ray_cast_hit_floor:
-			trail_closed.emit()
-			ray_cast_hit_floor = false
-	elif collider_layer == 16: #Floor
+	if collider_layer == 16: #Floor
 		if not ray_cast_hit_floor:
 			ray_cast_hit_floor = true
 			trail_started.emit()
+	elif collider_layer == 2: #Border
+		if ray_cast_hit_floor:
+			trail_closed.emit(trail_path.curve)
+			ray_cast_hit_floor = false
 
 
 func _on_direction_changed() -> void:
@@ -93,7 +93,7 @@ func _on_trail_started() -> void:
 	var _collision_polygon_3d: CollisionPolygon3D = add_trail_collision()
 
 
-func _on_trail_closed() -> void:
+func _on_trail_closed(_trail_curve: Curve) -> void:
 	can_stop = true
 	trail_active = false
 	trail_path.curve = null

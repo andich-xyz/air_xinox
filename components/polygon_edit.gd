@@ -12,6 +12,7 @@ var default_polygon: PackedVector2Array
 @onready var floor_combiner: CSGCombiner3D = %Floor
 @onready var border_union: CSGCombiner3D = %BorderUnion
 @onready var border_subtraction: CSGCombiner3D = %BorderSubtraction
+@onready var border_sub_subtraction: CSGCombiner3D = %BorderSubSubtraction
 @onready var border_collision_union: CSGCombiner3D = %BorderCollisionUnion
 @onready var border_collision_subtraction: CSGCombiner3D = %BorderCollisionSubtraction
 var csg_floor: CSGPolygon3D
@@ -28,6 +29,13 @@ func _ready() -> void:
 	border_inner = border_subtraction.get_node_or_null(^"BorderInner")
 	csg_border_collision_outer = border_collision_subtraction.get_node_or_null(^"CSGBorderCollisionInner")
 	csg_border_collision_inner = border_collision_subtraction.get_node_or_null(^"CSGBorderCollisionInner")
+	clear_geometry()
+
+func clear_geometry() -> void: 
+	free_children(floor_combiner)
+	free_children(border_union)
+	free_children(border_collision_union)
+	free_children(border_collision_subtraction)
 
 
 func set_offset(_offset: float) -> void:
@@ -127,3 +135,12 @@ func _create_border_collision() -> void:
 	
 	csg_border_collision_outer.name = "CSGBorderCollisionOuter"
 	csg_border_collision_inner.name = "CSGBorderCollisionInner"
+
+
+func free_children(node: Node) -> void:
+	for child: Node in node.get_children():
+		child.queue_free()
+
+
+func add_to_border(csg_polygon_3d: CSGPolygon3D) -> void: 
+	pass

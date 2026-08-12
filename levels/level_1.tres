@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://cd4fli6rlbcfr"]
+
+[ext_resource type="Script" uid="uid://bj05u4imn6w3e" path="res://game_mode/level_data.gd" id="1_8g6tw"]
+
+[resource]
+script = ExtResource("1_8g6tw")
+level_area_geometry = PackedVector2Array(-4, -4, -4, 4, 1, 4, 1, 7, 4, 7, 4, 4, 4, -4, -4, -4, -4, -4)
+metadata/_custom_type_script = "uid://bj05u4imn6w3e"

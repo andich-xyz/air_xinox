@@ -12,9 +12,16 @@ config_version=5
 
 config/name="Air Xinox"
 config/tags=PackedStringArray("3d", "game", "top_down")
-run/main_scene="uid://bv6exkb6v5hjn"
+run/main_scene="uid://l0xxgyxnjvn8"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[file_customization]
+
+folder_colors={
+"res://components/": "green",
+"res://levels/": "blue"
+}
 
 [input]
 

@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://bv6exkb6v5hjn"]
 
-[ext_resource type="Script" uid="uid://bg7von6hpdos1" path="res://polygon_edit.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://bg7von6hpdos1" path="res://components/polygon_edit.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://brq4mktu0c67m" path="res://player/player.tscn" id="1_ig7tw"]
+[ext_resource type="Resource" uid="uid://cd4fli6rlbcfr" path="res://levels/level_1.tres" id="2_7mycd"]
 [ext_resource type="Material" uid="uid://sdre3avqwhey" path="res://border/border_material.tres" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwye5fb8igv6u" path="res://enemy/enemy.tscn" id="4_1bvp3"]
-[ext_resource type="Script" uid="uid://c12jj44u28o16" path="res://game_mode.gd" id="5_lquwl"]
+[ext_resource type="Script" uid="uid://c12jj44u28o16" path="res://game_mode/game_mode.gd" id="5_lquwl"]
 
 [sub_resource type="Gradient" id="Gradient_1bvp3"]
 offsets = PackedFloat32Array(0)
@@ -40,7 +41,7 @@ data = PackedVector3Array(-5, -0.50000024, -5, -4, -0.49999982, 4, -4, -0.500000
 
 [node name="GameMode" type="Node" parent="." unique_id=17812670]
 script = ExtResource("5_lquwl")
-level_area_geometry = PackedVector2Array(-4, -4, -4, 4, 1, 4, 1, 7, 4, 7, 4, 4, 4, -4, -4, -4)
+level_data = ExtResource("2_7mycd")
 
 [node name="Player" parent="." unique_id=668156014 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 4.5)
@@ -108,7 +109,8 @@ environment = SubResource("Environment_h2yge")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="CSGPolygonEdit" type="CSGPolygon3D" parent="." unique_id=398301795]
+[node name="LevelEditor" type="CSGPolygon3D" parent="." unique_id=398301795]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.5, 0)
 visible = false
 polygon = PackedVector2Array(-4, -4, -4, 4, 1, 4, 1, 7, 4, 7, 4, 4, 4, -4, -4, -4, -4, -4)
