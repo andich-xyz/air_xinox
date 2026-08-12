@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://brq4mktu0c67m"]
 
 [ext_resource type="Script" uid="uid://b8p71uovxlsh7" path="res://player/player.gd" id="1_oul6g"]
-[ext_resource type="Script" uid="uid://crasty04ap057" path="res://trail_path/trail_path.gd" id="2_rkbax"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_kqu6x"]
 radius = 0.25
@@ -13,6 +12,7 @@ radius = 0.25
 [sub_resource type="Curve3D" id="Curve3D_g1dw6"]
 
 [node name="Player" type="CharacterBody3D" unique_id=2027086565]
+collision_layer = 4
 script = ExtResource("1_oul6g")
 metadata/_custom_type_script = "uid://b8p71uovxlsh7"
 
@@ -35,8 +35,11 @@ collision_mask = 18
 [node name="TrailPath" type="Path3D" parent="." unique_id=1269560385]
 top_level = true
 curve = SubResource("Curve3D_g1dw6")
-script = ExtResource("2_rkbax")
 
-[connection signal="direction_changed" from="." to="." method="_on_direction_changed"]
-[connection signal="trail_closed" from="." to="." method="_on_trail_closed"]
-[connection signal="trail_started" from="." to="." method="_on_trail_started"]
+[node name="EnemyArea3D" type="Area3D" parent="." unique_id=1458849033]
+collision_layer = 0
+collision_mask = 8
+monitorable = false
+
+[connection signal="trail_closed" from="." to="EnemyArea3D" method="set_monitoring" binds= [false]]
+[connection signal="trail_started" from="." to="EnemyArea3D" method="set_monitoring" binds= [true]]

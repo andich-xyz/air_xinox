@@ -20,8 +20,6 @@ func _on_area_3d_body_entered(_body: Node3D) -> void:
 func trigger() -> void: 
 	mateial.albedo_color = TRIGGERED_COLOR
 	timer.start()
-
-
 func _on_timer_timeout() -> void:
 	if previous_neighbor:
 		previous_neighbor.trigger()
